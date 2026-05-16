@@ -1,0 +1,6 @@
+protocol_type,service,flag,severity,source_reliability,risk_note
+tcp,private,S0,HIGH,A,"Repeated TCP private-service S0 failures often indicate SYN scan or denial-of-service style probing."
+tcp,http,SF,MEDIUM,B,"HTTP sessions with abnormal byte volume should be reviewed for web exploitation or exfiltration patterns."
+tcp,ftp_data,SF,MEDIUM,B,"FTP data traffic with asymmetric bytes can indicate bulk transfer or staging behavior."
+udp,other,SF,LOW,C,"UDP other traffic is noisy; only escalate when statistical behavior is abnormal."
+icmp,eco_i,SF,MEDIUM,B,"ICMP echo patterns may indicate host discovery or ping sweep behavior when volume is elevated."
